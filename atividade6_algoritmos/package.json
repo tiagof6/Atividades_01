@@ -1,0 +1,16 @@
+{
+  "name": "atividade6_algoritmos",
+  "version": "1.0.0",
+  "description": "Atividade 6 - Prática de Algoritmos em TypeScript",
+  "main": "exercicios.ts",
+  "scripts": {
+    "start": "ts-node exercicios.ts"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7"
+  }
+}

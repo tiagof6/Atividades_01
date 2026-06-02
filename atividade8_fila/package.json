@@ -1,0 +1,19 @@
+{
+  "name": "atividade8_fila",
+  "version": "1.0.0",
+  "description": "Atividade 8 - Fila Preferencial e Normal CLI",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "ts-node index.ts"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/prompt-sync": "^4.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

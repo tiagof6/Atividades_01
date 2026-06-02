@@ -1,0 +1,19 @@
+{
+  "name": "atividade5_megasena_consulta",
+  "version": "1.0.0",
+  "description": "Atividade 5 - HTTP Request Consulta Mega-Sena c/ CSV",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node ./src/server",
+    "dev": "nodemon ./src/server",
+    "db:init": "node ./src/infra/run-sql"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
